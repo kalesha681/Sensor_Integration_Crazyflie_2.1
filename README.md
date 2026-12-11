@@ -138,7 +138,7 @@ Check out the [Bitcraze crazyflie-firmware documentation](https://www.bitcraze.i
 
 ## Generated documentation
 
-The easiest way to generate the API documentation is to use the [toolbelt](https://github.com/bitcraze/toolbelt)
+The easiest way to generate the API documentation is to use the  [toolbelt](https://github.com/bitcraze/toolbelt)
 
 ```tb build-docs```
 
